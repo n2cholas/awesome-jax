@@ -149,6 +149,7 @@ This section contains libraries that are well-made and useful, but have not nece
 - [tatva](https://github.com/smec-ethz/tatva) - Energy-centric finite-element library that allows writing any complex problem as an energy functional and uses JVPs and Sparse differentiation for scalability. <img src="https://img.shields.io/github/stars/smec-ethz/tatva?style=social" align="center">
 - [sparsejac](https://github.com/mfschubert/sparsejac) - Efficient forward- and reverse-mode sparse jacobians with JAX. <img src="https://img.shields.io/github/stars/mfschubert/sparsejac?style=social" align="center">
 - [Reinforced-lib](https://github.com/m-wojnar/reinforced-lib) - Reinforcement learning library built on JAX. <img src="https://img.shields.io/github/stars/m-wojnar/reinforced-lib?style=social" align="center">
+- [AeroJAX](https://github.com/arriemeijer-creator/AeroJAX) - A high-performance, differentiable CFD solver for JAX optimized for Neural Operator integration and fast-loop simulation. <img src="https://img.shields.io/github/stars/arriemeijer-creator/AeroJAX?style=social" align="center">
 
 <a name="models-and-projects" />
 
