@@ -145,6 +145,7 @@ This section contains libraries that are well-made and useful, but have not nece
 - [torchax](https://github.com/google/torchax/) - A library for Jax to interoperate with model code written in PyTorch.<img src="https://img.shields.io/github/stars/google/torchax?style=social" align="center">
 - [tensorcircuit-ng](https://github.com/tensorcircuit/tensorcircuit-ng) - Differentiable tensor-network-based quantum software framework. <img src="https://img.shields.io/github/stars/tensorcircuit/tensorcircuit-ng?style=social" align="center">
 - [Exponax](https://github.com/Ceyron/exponax) - Efficient PDE solvers in 1D, 2D, and 3D using Fourier spectral methods and exponential time differencing. <img src="https://img.shields.io/github/stars/Ceyron/exponax?style=social" align="center">
+- [gfnx](https://github.com/d-tiapkin/gfnx) - Fast and scalable library for Generative Flow Networks in JAX. <img src="https://img.shields.io/github/stars/d-tiapkin/gfnx?style=social" align="center">
 
 <a name="models-and-projects" />
 
