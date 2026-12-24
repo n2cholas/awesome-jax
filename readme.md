@@ -153,6 +153,7 @@ This section contains libraries that are well-made and useful, but have not nece
 - [sparsejac](https://github.com/mfschubert/sparsejac) - Efficient forward- and reverse-mode sparse jacobians with JAX. <img src="https://img.shields.io/github/stars/mfschubert/sparsejac?style=social" align="center">
 - [Reinforced-lib](https://github.com/m-wojnar/reinforced-lib) - Reinforcement learning library built on JAX. <img src="https://img.shields.io/github/stars/m-wojnar/reinforced-lib?style=social" align="center">
 - [AeroJAX](https://github.com/arriemeijer-creator/AeroJAX) - A high-performance, differentiable CFD solver for JAX optimized for Neural Operator integration and fast-loop simulation. <img src="https://img.shields.io/github/stars/arriemeijer-creator/AeroJAX?style=social" align="center">
+- [DSTZ](https://github.com/ztxtech/dstz) - Python library for Dempster-Shafer evidence theory, belief functions, and uncertainty reasoning with NumPy, PyTorch, and JAX backends. <img src="https://img.shields.io/github/stars/ztxtech/dstz?style=social" align="center">
 
 <a name="models-and-projects" />
 
